@@ -1,0 +1,6 @@
+cadquery
+mpxj
+numpy
+pandas
+matplotlib
+pyyaml
