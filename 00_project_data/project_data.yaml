@@ -1,0 +1,139 @@
+# Single source of truth for the project.
+# Every script in this repository reads its numbers from this file.
+# ALL DATA IS FICTIONAL. Self-directed portfolio project.
+
+project:
+  id: JIG-2027-001
+  name: Assembly and drilling jig for a fuselage frame segment
+  client: Nordwerk Aerostructures GmbH, Hamburg (fictional)
+  design_team: Engineering office, Toulouse (fictional)
+  machining_supplier: Precision machining supplier, Bremen (fictional)
+  project_manager: Ian Sony Cherian
+  currency: EUR
+  budget_at_completion_eur: 450000
+  start_date: 2027-01-11          # Monday, week 1
+  working_days_per_week: 5
+  approach: Plan-driven, phase-gated (PDR, CDR, FAI, acceptance)
+
+requirements:
+  hole_position_tolerance_mm: 0.10     # required position tolerance of drilled holes (+/-)
+  frame_segment_length_mm: 1800
+  drilled_holes_per_frame: 48
+  max_jig_deflection_mm: 0.05          # under drilling load
+  acceptance: First article inspection per AS9102, then customer trial on 3 frames
+
+work_packages:
+  - id: WP1
+    name: Project management
+    owner: Project Manager (Hamburg)
+  - id: WP2
+    name: Design and analysis
+    owner: Design Lead (Toulouse)
+  - id: WP3
+    name: Procurement
+    owner: Procurement Lead (Hamburg)
+  - id: WP4
+    name: Manufacturing and assembly
+    owner: Machining Supplier (Bremen)
+  - id: WP5
+    name: Metrology and acceptance
+    owner: Metrology Lead (Hamburg)
+  - id: WP6
+    name: Documentation and handover
+    owner: Project Manager (Hamburg)
+
+# duration_weeks = 0 marks a milestone.
+# predecessors = finish-to-start links.
+tasks:
+  - {id: M01, wp: WP1, name: Kick-off,                                   duration_weeks: 0, predecessors: [],         cost_eur: 0,      owner: Project Manager}
+  - {id: T01, wp: WP1, name: Project plan and baseline,                  duration_weeks: 2, predecessors: [M01],      cost_eur: 12000,  owner: Project Manager}
+  - {id: T02, wp: WP2, name: Requirements and interface definition,      duration_weeks: 3, predecessors: [T01],      cost_eur: 18000,  owner: Design Lead}
+  - {id: T03, wp: WP2, name: Concept design,                             duration_weeks: 4, predecessors: [T02],      cost_eur: 32000,  owner: Design Lead}
+  - {id: M02, wp: WP2, name: Preliminary Design Review (PDR),            duration_weeks: 0, predecessors: [T03],      cost_eur: 0,      owner: Project Manager}
+  - {id: T04, wp: WP2, name: Detailed 3D design,                         duration_weeks: 6, predecessors: [M02],      cost_eur: 60000,  owner: Design Lead}
+  - {id: T05, wp: WP2, name: Stiffness and tolerance analysis,           duration_weeks: 3, predecessors: [T04],      cost_eur: 18000,  owner: Design Lead}
+  - {id: T06, wp: WP2, name: Manufacturing drawings and bill of materials, duration_weeks: 3, predecessors: [T04],    cost_eur: 20000,  owner: Design Lead}
+  - {id: M03, wp: WP2, name: Critical Design Review (CDR),               duration_weeks: 0, predecessors: [T05, T06], cost_eur: 0,      owner: Project Manager}
+  - {id: M04, wp: WP3, name: Release to manufacture,                     duration_weeks: 0, predecessors: [M03],      cost_eur: 0,      owner: Project Manager}
+  - {id: T07, wp: WP3, name: Machined parts sourcing and order,          duration_weeks: 2, predecessors: [M04],      cost_eur: 4000,   owner: Procurement Lead}
+  - {id: T08, wp: WP3, name: "Standard parts order (pins, bushings, clamps)", duration_weeks: 1, predecessors: [M04],   cost_eur: 3000,   owner: Procurement Lead}
+  - {id: T09, wp: WP4, name: Machining of base frame and pickups,        duration_weeks: 8, predecessors: [T07],      cost_eur: 110000, owner: Machining Supplier}
+  - {id: T10, wp: WP4, name: Standard parts delivery,                    duration_weeks: 6, predecessors: [T08],      cost_eur: 25000,  owner: Procurement Lead}
+  - {id: T11, wp: WP4, name: Jig assembly,                               duration_weeks: 3, predecessors: [T09, T10], cost_eur: 30000,  owner: Machining Supplier}
+  - {id: T12, wp: WP5, name: Laser tracker setting and alignment,        duration_weeks: 2, predecessors: [T11],      cost_eur: 16000,  owner: Metrology Lead}
+  - {id: T13, wp: WP5, name: First article inspection (AS9102),          duration_weeks: 1, predecessors: [T12],      cost_eur: 8000,   owner: Quality Lead}
+  - {id: M05, wp: WP5, name: FAI passed,                                 duration_weeks: 0, predecessors: [T13],      cost_eur: 0,      owner: Quality Lead}
+  - {id: T14, wp: WP5, name: Customer trial and acceptance tests,        duration_weeks: 2, predecessors: [M05],      cost_eur: 14000,  owner: Metrology Lead}
+  - {id: M06, wp: WP5, name: Customer acceptance,                        duration_weeks: 0, predecessors: [T14],      cost_eur: 0,      owner: Project Manager}
+  - {id: T15, wp: WP6, name: Tool documentation and user manual,         duration_weeks: 3, predecessors: [T11],      cost_eur: 10000,  owner: Design Lead}
+  - {id: T16, wp: WP6, name: Handover and lessons learned,               duration_weeks: 1, predecessors: [M06, T15], cost_eur: 4000,   owner: Project Manager}
+  - {id: M07, wp: WP6, name: Project closure,                            duration_weeks: 0, predecessors: [T16],      cost_eur: 0,      owner: Project Manager}
+
+# Costs that run for the whole project, not tied to one task.
+# Spread evenly over the project duration; earned value = planned value.
+level_of_effort:
+  - id: LOE1
+    wp: WP1
+    name: Project management, reporting and quality assurance
+    cost_eur: 66000
+
+# Task costs (384,000) + level of effort (66,000) = budget at completion (450,000)
+
+risks:
+  - {id: R01, title: Machining supplier capacity conflict delays delivery,      probability: 0.40, cost_impact_eur: 25000, schedule_impact_weeks: 4, owner: Procurement Lead, mitigation: Qualify a second machining supplier; weekly progress calls}
+  - {id: R02, title: Client changes frame interface after CDR,                   probability: 0.30, cost_impact_eur: 30000, schedule_impact_weeks: 3, owner: Project Manager,  mitigation: Freeze interface at PDR; change control board for every change}
+  - {id: R03, title: Tolerance stack-up exceeds hole position tolerance,         probability: 0.20, cost_impact_eur: 30000, schedule_impact_weeks: 3, owner: Design Lead,      mitigation: Monte Carlo stack-up in detailed design; adjustable pickups}
+  - {id: R04, title: Laser tracker or metrology team unavailable for FAI,       probability: 0.25, cost_impact_eur: 8000,  schedule_impact_weeks: 2, owner: Metrology Lead,   mitigation: Book tracker at CDR; external metrology service as backup}
+  - {id: R05, title: Long lead time for aluminium plate,                        probability: 0.30, cost_impact_eur: 6000,  schedule_impact_weeks: 3, owner: Procurement Lead, mitigation: Order raw material at PDR}
+  - {id: R06, title: DE/FR communication gaps cause design rework,              probability: 0.30, cost_impact_eur: 12000, schedule_impact_weeks: 1, owner: Project Manager,  mitigation: Weekly sync in English; one shared interface document}
+  - {id: R07, title: Jig deflection under drilling load above limit,            probability: 0.15, cost_impact_eur: 20000, schedule_impact_weeks: 2, owner: Design Lead,      mitigation: FEM stiffness check before CDR}
+  - {id: R08, title: Non-conformance at first article inspection,               probability: 0.25, cost_impact_eur: 15000, schedule_impact_weeks: 2, owner: Quality Lead,     mitigation: Pre-inspection at supplier before delivery}
+  - {id: R09, title: Key designer leaves the project,                           probability: 0.10, cost_impact_eur: 18000, schedule_impact_weeks: 3, owner: Design Lead,      mitigation: Documented design reviews; named backup designer}
+  - {id: R10, title: Customer trial slot on assembly line not available,        probability: 0.20, cost_impact_eur: 5000,  schedule_impact_weeks: 2, owner: Project Manager,  mitigation: Book trial slot 8 weeks ahead}
+
+# Status at the end of month 5 (end of week 21).
+status_month5:
+  status_week: 21
+  status_date: 2027-06-04
+  summary: >
+    Design phase closed with a cost overrun on detailed design (rework after PDR comments).
+    Machined parts sourcing took 3 instead of 2 weeks. The machining supplier has a
+    capacity conflict and will start machining 4 weeks late (risk R01 occurred).
+  percent_complete:     # per task, at status date
+    T01: 100
+    T02: 100
+    T03: 100
+    T04: 100
+    T05: 100
+    T06: 100
+    T07: 100
+    T08: 100
+    T09: 0
+    T10: 33
+  actual_cost_eur:      # per task, cumulative to status date
+    T01: 13000
+    T02: 18000
+    T03: 35000
+    T04: 69000
+    T05: 18000
+    T06: 22000
+    T07: 6000
+    T08: 3000
+    T09: 0
+    T10: 8000
+    LOE1: 40000
+  forecast_delay_weeks: 4
+  corrective_action_options:
+    - id: A
+      name: Expedite machining (supplier overtime and second shift)
+      extra_cost_eur: 18000
+      weeks_recovered: 3
+    - id: B
+      name: Move 2 pickup parts to the second qualified supplier
+      extra_cost_eur: 9000
+      weeks_recovered: 2
+    - id: C
+      name: Accept the delay and re-plan customer acceptance
+      extra_cost_eur: 0
+      weeks_recovered: 0
+  recommended_option: B
