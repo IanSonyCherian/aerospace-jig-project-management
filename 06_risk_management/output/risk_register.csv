@@ -1,0 +1,11 @@
+id,title,probability,cost_impact_eur,schedule_impact_weeks,owner,mitigation,status_month5,probability_month5,p_score,i_score,risk_score,rating,expected_value_eur,expected_value_month5_eur
+R01,Machining supplier capacity conflict delays delivery,0.4,25000,4,Procurement Lead,Qualify a second machining supplier; weekly progress calls,"Occurred: now issue, handled by recovery option B",0.0,4,4,16,High,10000.0,0.0
+R02,Client changes frame interface after CDR,0.3,30000,3,Project Manager,Freeze interface at PDR; change control board for every change,Open,0.3,3,4,12,High,9000.0,9000.0
+R03,Tolerance stack-up exceeds hole position tolerance,0.2,30000,3,Design Lead,Monte Carlo stack-up in detailed design; adjustable pickups,Open: reduced by acclimatisation rule (Step 3),0.05,2,4,8,Medium,6000.0,1500.0
+R08,Non-conformance at first article inspection,0.25,15000,2,Quality Lead,Pre-inspection at supplier before delivery,Open,0.25,3,3,9,Medium,3750.0,3750.0
+R06,DE/FR communication gaps cause design rework,0.3,12000,1,Project Manager,Weekly sync in English; one shared interface document,Open,0.3,3,3,9,Medium,3600.0,3600.0
+R07,Jig deflection under drilling load above limit,0.15,20000,2,Design Lead,FEM stiffness check before CDR,Closed: stiffness verified before CDR,0.0,2,3,6,Medium,3000.0,0.0
+R04,Laser tracker or metrology team unavailable for FAI,0.25,8000,2,Metrology Lead,Book tracker at CDR; external metrology service as backup,Open,0.25,3,2,6,Medium,2000.0,2000.0
+R05,Long lead time for aluminium plate,0.3,6000,3,Procurement Lead,Order raw material at PDR,Closed: raw material delivered,0.0,3,2,6,Medium,1800.0,0.0
+R09,Key designer leaves the project,0.1,18000,3,Design Lead,Documented design reviews; named backup designer,Closed: design phase finished,0.0,1,3,3,Low,1800.0,0.0
+R10,Customer trial slot on assembly line not available,0.2,5000,2,Project Manager,Book trial slot 8 weeks ahead,Open,0.2,2,1,2,Low,1000.0,1000.0
