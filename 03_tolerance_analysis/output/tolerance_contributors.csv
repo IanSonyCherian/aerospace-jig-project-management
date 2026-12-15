@@ -1,0 +1,10 @@
+contributor,tol_mm,distribution,source,variance_share_pct
+Thermal mismatch jig/part at 1705 mm,0.0392,uniform,assumption,58.5007
+Drill clearance in bushing bore F7,0.02,uniform,assumption,15.2166
+Drill wander at hole exit,0.03,normal,assumption,11.4124
+Bushing bore position in drill plate,0.02,normal,Step 2 jig design,5.0722
+Pickup / drill plate alignment,0.02,normal,Step 2 jig design,5.0722
+Laser tracker measurement uncertainty,0.015,normal,assumption,2.8531
+Locating pin position in base plate,0.01,normal,Step 2 jig design,1.268
+Bushing concentricity bore to OD,0.005,normal,assumption,0.317
+"Pin radius variation, 12 h6",0.0028,uniform,ISO 286 h6,0.2877
