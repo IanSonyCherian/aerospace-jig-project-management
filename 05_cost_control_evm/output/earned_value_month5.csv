@@ -1,0 +1,18 @@
+metric,value,unit
+Status week,21,
+Status date,2027-06-04,
+Budget at completion (BAC),450000,EUR
+Planned value (PV),226542.7927927928,EUR
+Earned value (EV),212709.45945945947,EUR
+Actual cost (AC),232000,EUR
+Cost variance (CV = EV - AC),-19290.540540540533,EUR
+Schedule variance (SV = EV - PV),-13833.333333333343,EUR
+Cost performance index (CPI),0.9168511183597391,
+Schedule performance index (SPI),0.9389372172789183,
+Estimate at completion (EAC = BAC / CPI),490810.33004034177,EUR
+Estimate to complete (ETC),258810.33004034177,EUR
+Variance at completion (VAC),-40810.33004034177,EUR
+To-complete performance index (TCPI),1.088488718075874,
+Earned schedule (week),20.297816394192296,week
+Schedule delay from EVM,0.7021836058077042,weeks
+Forecast machining delay (supplier),4,weeks

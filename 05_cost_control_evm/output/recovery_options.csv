@@ -1,0 +1,4 @@
+option,action,extra_cost_eur,weeks_recovered,remaining_delay_weeks,new_end_date,eac_with_action_eur,cost_per_week_recovered_eur,recommended
+A,Expedite machining (supplier overtime and second shift),18000,3,1,2027-10-01,508810,6000.0,False
+B,Move 2 pickup parts to the second qualified supplier,9000,2,2,2027-10-08,499810,4500.0,True
+C,Accept the delay and re-plan customer acceptance,0,0,4,2027-10-22,490810,,False
