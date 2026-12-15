@@ -1,0 +1,57 @@
+feature_id,type,x_mm,y_mm,z_mm,nominal_size_mm,position_tolerance_mm,datum_reference,standard
+A1,rest pad (datum A),350.0,150,20,60,0.01,-,
+A2,rest pad (datum A),350.0,450,20,60,0.01,-,
+A3,rest pad (datum A),1850.0,300.0,20,60,0.01,-,
+B1,locating pin 12 h6 (datum B),500.0,80,40,12,0.01,A,
+B2,locating pin 12 h6 (datum B),1700.0,80,40,12,0.01,A,
+C1,end stop (datum C),200.0,300.0,30.0,80,0.01,"A, B",
+P1,adjustable pickup,90.0,300.0,300,160,0.02,"A, B, C",
+P2,adjustable pickup,2070.0,300.0,300,160,0.02,"A, B, C",
+D01,"drill bushing DIN 179, bore 4.8 F7",295.0,260.0,325,4.8,0.02,"A, B, C",DIN 179
+D02,"drill bushing DIN 179, bore 4.8 F7",365.0,260.0,325,4.8,0.02,"A, B, C",DIN 179
+D03,"drill bushing DIN 179, bore 4.8 F7",435.0,260.0,325,4.8,0.02,"A, B, C",DIN 179
+D04,"drill bushing DIN 179, bore 4.8 F7",505.0,260.0,325,4.8,0.02,"A, B, C",DIN 179
+D05,"drill bushing DIN 179, bore 4.8 F7",575.0,260.0,325,4.8,0.02,"A, B, C",DIN 179
+D06,"drill bushing DIN 179, bore 4.8 F7",645.0,260.0,325,4.8,0.02,"A, B, C",DIN 179
+D07,"drill bushing DIN 179, bore 4.8 F7",715.0,260.0,325,4.8,0.02,"A, B, C",DIN 179
+D08,"drill bushing DIN 179, bore 4.8 F7",785.0,260.0,325,4.8,0.02,"A, B, C",DIN 179
+D09,"drill bushing DIN 179, bore 4.8 F7",855.0,260.0,325,4.8,0.02,"A, B, C",DIN 179
+D10,"drill bushing DIN 179, bore 4.8 F7",925.0,260.0,325,4.8,0.02,"A, B, C",DIN 179
+D11,"drill bushing DIN 179, bore 4.8 F7",995.0,260.0,325,4.8,0.02,"A, B, C",DIN 179
+D12,"drill bushing DIN 179, bore 4.8 F7",1065.0,260.0,325,4.8,0.02,"A, B, C",DIN 179
+D13,"drill bushing DIN 179, bore 4.8 F7",1135.0,260.0,325,4.8,0.02,"A, B, C",DIN 179
+D14,"drill bushing DIN 179, bore 4.8 F7",1205.0,260.0,325,4.8,0.02,"A, B, C",DIN 179
+D15,"drill bushing DIN 179, bore 4.8 F7",1275.0,260.0,325,4.8,0.02,"A, B, C",DIN 179
+D16,"drill bushing DIN 179, bore 4.8 F7",1345.0,260.0,325,4.8,0.02,"A, B, C",DIN 179
+D17,"drill bushing DIN 179, bore 4.8 F7",1415.0,260.0,325,4.8,0.02,"A, B, C",DIN 179
+D18,"drill bushing DIN 179, bore 4.8 F7",1485.0,260.0,325,4.8,0.02,"A, B, C",DIN 179
+D19,"drill bushing DIN 179, bore 4.8 F7",1555.0,260.0,325,4.8,0.02,"A, B, C",DIN 179
+D20,"drill bushing DIN 179, bore 4.8 F7",1625.0,260.0,325,4.8,0.02,"A, B, C",DIN 179
+D21,"drill bushing DIN 179, bore 4.8 F7",1695.0,260.0,325,4.8,0.02,"A, B, C",DIN 179
+D22,"drill bushing DIN 179, bore 4.8 F7",1765.0,260.0,325,4.8,0.02,"A, B, C",DIN 179
+D23,"drill bushing DIN 179, bore 4.8 F7",1835.0,260.0,325,4.8,0.02,"A, B, C",DIN 179
+D24,"drill bushing DIN 179, bore 4.8 F7",1905.0,260.0,325,4.8,0.02,"A, B, C",DIN 179
+D25,"drill bushing DIN 179, bore 4.8 F7",295.0,340.0,325,4.8,0.02,"A, B, C",DIN 179
+D26,"drill bushing DIN 179, bore 4.8 F7",365.0,340.0,325,4.8,0.02,"A, B, C",DIN 179
+D27,"drill bushing DIN 179, bore 4.8 F7",435.0,340.0,325,4.8,0.02,"A, B, C",DIN 179
+D28,"drill bushing DIN 179, bore 4.8 F7",505.0,340.0,325,4.8,0.02,"A, B, C",DIN 179
+D29,"drill bushing DIN 179, bore 4.8 F7",575.0,340.0,325,4.8,0.02,"A, B, C",DIN 179
+D30,"drill bushing DIN 179, bore 4.8 F7",645.0,340.0,325,4.8,0.02,"A, B, C",DIN 179
+D31,"drill bushing DIN 179, bore 4.8 F7",715.0,340.0,325,4.8,0.02,"A, B, C",DIN 179
+D32,"drill bushing DIN 179, bore 4.8 F7",785.0,340.0,325,4.8,0.02,"A, B, C",DIN 179
+D33,"drill bushing DIN 179, bore 4.8 F7",855.0,340.0,325,4.8,0.02,"A, B, C",DIN 179
+D34,"drill bushing DIN 179, bore 4.8 F7",925.0,340.0,325,4.8,0.02,"A, B, C",DIN 179
+D35,"drill bushing DIN 179, bore 4.8 F7",995.0,340.0,325,4.8,0.02,"A, B, C",DIN 179
+D36,"drill bushing DIN 179, bore 4.8 F7",1065.0,340.0,325,4.8,0.02,"A, B, C",DIN 179
+D37,"drill bushing DIN 179, bore 4.8 F7",1135.0,340.0,325,4.8,0.02,"A, B, C",DIN 179
+D38,"drill bushing DIN 179, bore 4.8 F7",1205.0,340.0,325,4.8,0.02,"A, B, C",DIN 179
+D39,"drill bushing DIN 179, bore 4.8 F7",1275.0,340.0,325,4.8,0.02,"A, B, C",DIN 179
+D40,"drill bushing DIN 179, bore 4.8 F7",1345.0,340.0,325,4.8,0.02,"A, B, C",DIN 179
+D41,"drill bushing DIN 179, bore 4.8 F7",1415.0,340.0,325,4.8,0.02,"A, B, C",DIN 179
+D42,"drill bushing DIN 179, bore 4.8 F7",1485.0,340.0,325,4.8,0.02,"A, B, C",DIN 179
+D43,"drill bushing DIN 179, bore 4.8 F7",1555.0,340.0,325,4.8,0.02,"A, B, C",DIN 179
+D44,"drill bushing DIN 179, bore 4.8 F7",1625.0,340.0,325,4.8,0.02,"A, B, C",DIN 179
+D45,"drill bushing DIN 179, bore 4.8 F7",1695.0,340.0,325,4.8,0.02,"A, B, C",DIN 179
+D46,"drill bushing DIN 179, bore 4.8 F7",1765.0,340.0,325,4.8,0.02,"A, B, C",DIN 179
+D47,"drill bushing DIN 179, bore 4.8 F7",1835.0,340.0,325,4.8,0.02,"A, B, C",DIN 179
+D48,"drill bushing DIN 179, bore 4.8 F7",1905.0,340.0,325,4.8,0.02,"A, B, C",DIN 179
