@@ -1,0 +1,24 @@
+id,work_package,name,owner,duration_weeks,milestone,predecessors,early_start_week,early_finish_week,late_start_week,late_finish_week,total_float_weeks,critical,start_date,finish_date,cost_eur
+M01,WP1,Kick-off,Project Manager,0,True,,0,0,0,0,0,True,2027-01-11,2027-01-11,0
+T01,WP1,Project plan and baseline,Project Manager,2,False,M01,0,2,0,2,0,True,2027-01-11,2027-01-22,12000
+T02,WP2,Requirements and interface definition,Design Lead,3,False,T01,2,5,2,5,0,True,2027-01-25,2027-02-12,18000
+T03,WP2,Concept design,Design Lead,4,False,T02,5,9,5,9,0,True,2027-02-15,2027-03-12,32000
+M02,WP2,Preliminary Design Review (PDR),Project Manager,0,True,T03,9,9,9,9,0,True,2027-03-12,2027-03-12,0
+T04,WP2,Detailed 3D design,Design Lead,6,False,M02,9,15,9,15,0,True,2027-03-15,2027-04-23,60000
+T05,WP2,Stiffness and tolerance analysis,Design Lead,3,False,T04,15,18,15,18,0,True,2027-04-26,2027-05-14,18000
+T06,WP2,Manufacturing drawings and bill of materials,Design Lead,3,False,T04,15,18,15,18,0,True,2027-04-26,2027-05-14,20000
+M03,WP2,Critical Design Review (CDR),Project Manager,0,True,"T05,T06",18,18,18,18,0,True,2027-05-14,2027-05-14,0
+M04,WP3,Release to manufacture,Project Manager,0,True,M03,18,18,18,18,0,True,2027-05-14,2027-05-14,0
+T07,WP3,Machined parts sourcing and order,Procurement Lead,2,False,M04,18,20,18,20,0,True,2027-05-17,2027-05-28,4000
+T08,WP3,"Standard parts order (pins, bushings, clamps)",Procurement Lead,1,False,M04,18,19,21,22,3,False,2027-05-17,2027-05-21,3000
+T09,WP4,Machining of base frame and pickups,Machining Supplier,8,False,T07,20,28,20,28,0,True,2027-05-31,2027-07-23,110000
+T10,WP4,Standard parts delivery,Procurement Lead,6,False,T08,19,25,22,28,3,False,2027-05-24,2027-07-02,25000
+T11,WP4,Jig assembly,Machining Supplier,3,False,"T09,T10",28,31,28,31,0,True,2027-07-26,2027-08-13,30000
+T12,WP5,Laser tracker setting and alignment,Metrology Lead,2,False,T11,31,33,31,33,0,True,2027-08-16,2027-08-27,16000
+T13,WP5,First article inspection (AS9102),Quality Lead,1,False,T12,33,34,33,34,0,True,2027-08-30,2027-09-03,8000
+M05,WP5,FAI passed,Quality Lead,0,True,T13,34,34,34,34,0,True,2027-09-03,2027-09-03,0
+T14,WP5,Customer trial and acceptance tests,Metrology Lead,2,False,M05,34,36,34,36,0,True,2027-09-06,2027-09-17,14000
+M06,WP5,Customer acceptance,Project Manager,0,True,T14,36,36,36,36,0,True,2027-09-17,2027-09-17,0
+T15,WP6,Tool documentation and user manual,Design Lead,3,False,T11,31,34,33,36,2,False,2027-08-16,2027-09-03,10000
+T16,WP6,Handover and lessons learned,Project Manager,1,False,"M06,T15",36,37,36,37,0,True,2027-09-20,2027-09-24,4000
+M07,WP6,Project closure,Project Manager,0,True,T16,37,37,37,37,0,True,2027-09-24,2027-09-24,0
