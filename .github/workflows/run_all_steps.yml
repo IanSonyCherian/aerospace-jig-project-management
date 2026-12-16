@@ -1,0 +1,37 @@
+name: Run all steps
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  run-all-steps:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: System libraries for CadQuery
+        run: sudo apt-get update && sudo apt-get install -y libgl1
+
+      - name: Install Python packages
+        run: pip install -r requirements.txt
+
+      - name: Rebuild every output from project_data.yaml
+        run: python run_all_steps.py
+
+      - name: Upload outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: project-outputs
+          path: "*/output/"
